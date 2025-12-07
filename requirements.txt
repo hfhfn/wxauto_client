@@ -1,0 +1,7 @@
+pyyaml>=6.0
+Pillow
+pywin32
+comtypes
+pyperclip
+psutil
+tenacity
